@@ -1,0 +1,11 @@
+Item,Category,Current_Stock,Reorder_Level,Cost_per_Unit,Units_Wasted,Total_Inventory_Value,Waste_Cost,Needs_Reorder
+Chicken,Protein,20,25,5.5,2,110.0,11.0,True
+Beef,Protein,15,20,6.5,1,97.5,6.5,True
+Lettuce,Produce,30,20,1.2,5,36.0,6.0,False
+Tomatoes,Produce,25,20,1.5,4,37.5,6.0,False
+Cheese,Dairy,18,15,3.0,2,54.0,6.0,False
+Bread,Grains,40,30,2.0,1,80.0,2.0,False
+Rice,Grains,50,40,1.8,0,90.0,0.0,False
+Pasta,Grains,35,25,2.2,1,77.0,2.2,False
+Milk,Dairy,22,20,2.5,3,55.0,7.5,False
+Eggs,Dairy,60,50,0.3,2,18.0,0.6,False
